@@ -114,7 +114,13 @@ Product implication:
 | Cancel/update ignored | The receiver only applies a message with a **higher `SEQUENCE`** for the same UID. If you ran `reset`, the SEQUENCE restarts at 0 and the old event may ignore new messages: always `cancel` **before** `reset`, or delete the old event by hand. |
 | Event shows on web but not on iPhone | Fetch-based sync; see the sync section above. |
 
-## Recording
+## Screenshots
 
-<!-- RECORDING: email-trigger -->
-<!-- Example: ![Email trigger demo](../docs/email-trigger.gif)  or  https://github.com/user-attachments/assets/<id> -->
+<img width="2172" height="724" alt="Terminal prompts with updated username" src="https://github.com/user-attachments/assets/53dc474f-d974-45ee-bca0-8b6be7231aab" />
+<img width="2172" height="724" alt="Terminal prompts updated to nitinBhatia" src="https://github.com/user-attachments/assets/525f325e-74d9-43e3-8664-a3252a27f285" />
+
+On android close the calendar app and reopen to resync, and on iOS use calendar button at bottom and on next screen and then pull to refresh
+<img width="1206" height="2622" alt="Screenshot iPhone 18 Pro 05-12-2026 at 7 43 28 PM" src="https://github.com/user-attachments/assets/7085df3f-00e3-46b9-8934-0c0cb51e1ca6" />
+
+
+
