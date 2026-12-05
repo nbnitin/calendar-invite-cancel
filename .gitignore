@@ -1,0 +1,9 @@
+node_modules/
+.imip-state.json
+.env
+.env.*
+!.env.example
+*.ics
+.DS_Store
+*.log
+__pycache__/

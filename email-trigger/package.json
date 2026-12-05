@@ -1,0 +1,14 @@
+{
+  "name": "calendar-cancel-email-trigger",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Send real iMIP (RFC 6047) REQUEST/CANCEL emails so the recipient's calendar adds and removes an event by UID.",
+  "main": "send-imip.js",
+  "license": "MIT",
+  "scripts": {
+    "imip": "node send-imip.js",
+    "dry-run": "node send-imip.js request --type single --dry-run"
+  },
+  "engines": { "node": ">=18" },
+  "dependencies": { "nodemailer": "^10.6.3" }
+}

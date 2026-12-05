@@ -1,0 +1,4 @@
+node_modules/
+.imip-state.json
+.env
+*.ics
