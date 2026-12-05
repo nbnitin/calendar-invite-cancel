@@ -109,16 +109,5 @@ Product implication:
 
 ## Recordings
 
-### Local trigger
-<!-- RECORDING: local-trigger -->
-<!-- Example: ![Local trigger demo](docs/local-trigger.gif)  or  https://github.com/user-attachments/assets/<id> -->
-
-### Email trigger
-<!-- RECORDING: email-trigger -->
-<!-- Example: ![Email trigger demo](docs/email-trigger.gif)  or  https://github.com/user-attachments/assets/<id> -->
-
-> Tip: on GitHub you can drag an `.mp4`/`.mov` into the README editor; it becomes a `https://github.com/user-attachments/assets/...` link that plays inline.
-
-## License
 
 [MIT](LICENSE)
