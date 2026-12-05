@@ -120,6 +120,7 @@ Product implication:
 <img width="2172" height="724" alt="Terminal prompts updated to nitinBhatia" src="https://github.com/user-attachments/assets/525f325e-74d9-43e3-8664-a3252a27f285" />
 
 On android close the calendar app and reopen to resync, and on iOS use calendar button at bottom and on next screen and then pull to refresh
+
 <img width="1206" height="2622" alt="Screenshot iPhone 18 Pro 05-12-2026 at 7 43 28 PM" src="https://github.com/user-attachments/assets/7085df3f-00e3-46b9-8934-0c0cb51e1ca6" />
 
 
